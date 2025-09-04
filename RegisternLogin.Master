@@ -1,0 +1,137 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="RegisternLogin.master.cs" Inherits="RentalCar2025.RegisternLogin" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <title>Car Rental | My Account</title>
+    <meta charset="UTF-8" />
+    <style>
+       
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            height: 100vh;
+            background: 
+                linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
+                url('images/car1.jpg') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        
+        .auth-container {
+            background-color: #ffffffdd; 
+            padding: 40px 50px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.15);
+            width: 400px;
+            max-width: 90vw;
+            box-sizing: border-box;
+        }
+
+        /* Header with logo and title */
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        header img {
+            width: 180px;
+            height: auto;
+            filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.2));
+        }
+        header h1 {
+            margin-top: 12px;
+            color: #8B0000;
+            font-weight: 600;
+            font-size: 28px;
+        }
+
+        input[type="text"], input[type="password"], select {
+            width: 100%;
+            padding: 10px 12px;
+            margin-top: 8px;
+            margin-bottom: 20px;
+            border: 2px solid #ccc;
+            border-radius: 7px;
+            font-size: 16px;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+            box-sizing: border-box;
+        }
+
+        input[type="text"]:hover,
+        input[type="password"]:hover,
+        select:hover,
+        input[type="text"]:focus,
+        input[type="password"]:focus,
+        select:focus {
+            border-color: #8B0000;
+            box-shadow: 0 0 8px #8B0000aa;
+            outline: none;
+        }
+
+
+        input[type="text"]:invalid,
+        input[type="password"]:invalid,
+        select:invalid {
+            border-color: #d9534f;
+        }
+
+        /* Button styling */
+        button, input[type="submit"], .btn-submit {
+            background-color: #8B0000;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+        button:hover, input[type="submit"]:hover, .btn-submit:hover {
+            background-color: #a52a2a;
+        }
+
+        /* Validation message styling */
+        .validation-message {
+            color: #d9534f;
+            font-size: 14px;
+            margin-top: -15px;
+            margin-bottom: 15px;
+            display: none;
+        }
+
+        /* Footer text */
+        footer {
+            margin-top: 20px;
+            font-size: 13px;
+            text-align: center;
+            color: #666;
+            user-select: none;
+        }
+    </style>
+
+    <asp:ContentPlaceHolder ID="Head" runat="server" />
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <div class="auth-container">
+            <header>
+                <img src="images/images2.png" alt="Car Rental Logo" />
+
+                <h1>Car Rental</h1>
+            </header>
+            
+           
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+
+            <footer>&copy; 2025 Car Rental. All rights reserved.</footer>
+        </div>
+    </form>
+</body>
+</html>
+
